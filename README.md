@@ -1,34 +1,32 @@
-# Juno PM
+# Juno PM — AI Associate PM for RocketShip
 
-> _(one-line pitch: what Juno does, for whom, in one sentence)_
+> Juno is an AI associate PM for RocketShip that turns scattered signals into sourced briefs and flags sales promises the roadmap may not back for PM review.
 
-_Your name · cohort · date_
+**Jay Bajaj** · **Product School AI Product Management Certification** · **December 2026 cohort**
 
-This repo is my final project for the **AI Product Management Certification**. Each module's artifact lives in its own folder.
-
-**How to use this template:** click **Use this template → Create a new repository**, name it `juno-pm`, and commit one module's artifact per session. In Module 6, the **Final Project Deliverables Builder** reads these files and turns them into your final presentation.
+This repository contains my six-module final project. Each module's artifact lives in its own folder, and the [final presentation](final-presentation.html) brings the work together.
 
 ---
 
 ## Module artifacts
 
 ### M1 · Save a Prompt as a Reusable Skill
-- **Skill file**, [`01-prompting/skill-file.md`](01-prompting/skill-file.md)
+- **Skill file**, [`01-prompting/skill-file.md`](01-prompting/skill-file.md). Defines Juno's sourced weekly insight brief and its limits.
 
 ### M2 · Prototype the Idea Worth Building
-- **Prototype**, [`02-prototype/prototype.md`](02-prototype/prototype.md). Link, what it demonstrates, and debrief.
+- **Prototype**, [`02-prototype/prototype.md`](02-prototype/prototype.md). Demonstrates a sales promise risk alert with Confirm, Correct, and Ignore.
 
 ### M3 · Write an AI PRD Engineers Can Build from
-- **AI PRD**, [`03-harness-prd/prd.md`](03-harness-prd/prd.md)
+- **AI PRD**, [`03-harness-prd/prd.md`](03-harness-prd/prd.md). Specifies the tools, permissions, evidence checks, and human decisions around Juno.
 
 ### M4 · Decide When an Agent Acts on Its Own
-- **Agent Control Panel**, [`04-agentic-workflows/agent-control-panel.md`](04-agentic-workflows/agent-control-panel.md). The lab, in class.
+- **Agent Control Panel**, [`04-agentic-workflows/agent-control-panel.md`](04-agentic-workflows/agent-control-panel.md). Sets Juno's autonomy level, checkpoints, and silent-failure fallbacks.
 
 ### M5 · Write the Rubric That Scores AI Output
-- **Human eval rubric**, [`05-evals/human-rubric.md`](05-evals/human-rubric.md). The lab, in class.
+- **Human eval rubric**, [`05-evals/human-rubric.md`](05-evals/human-rubric.md). Scores alert accuracy, safety, usefulness, and decision handling.
 
 ### M6 · Prove the AI Feature Is Worth Keeping
-- **Final presentation**, `final-presentation.html`. Built in the **Final Project Deliverables Builder** from the files above, then committed here. Submit this repo's URL and the presentation (its GitHub Pages link or the file) on the learning platform.
+- **Final presentation**, [`final-presentation.html`](final-presentation.html). Includes the Module 6 metrics plan and project reflection. The 25% baseline is a clearly labeled hypothetical planning assumption, not a measured result.
 
 ---
 
@@ -52,4 +50,4 @@ juno-pm/
 
 ---
 
-_Certification submission, AI Product Management Certification._
+_Product School AI Product Management Certification · December 2026 cohort_
